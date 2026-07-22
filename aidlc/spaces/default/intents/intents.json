@@ -1,0 +1,31 @@
+[
+  {
+    "uuid": "019f8079-71ba-7b24-80d2-61115b14bbb4",
+    "slug": "codebase-mapping",
+    "dirName": "260720-codebase-mapping",
+    "scope": "codebase-mapping",
+    "repos": [
+      "mobile",
+      "web"
+    ],
+    "status": "complete"
+  },
+  {
+    "uuid": "019f8710-2792-7579-86d5-5d01a0d24e18",
+    "slug": "monorepo-restructure",
+    "dirName": "260721-monorepo-restructure",
+    "scope": "refactor",
+    "repos": [
+      "mobile",
+      "web"
+    ],
+    "status": "complete"
+  },
+  {
+    "uuid": "019f875b-40e1-7089-a4e3-1d6a78d3e7e7",
+    "slug": "fix-ci-workflow-discover",
+    "dirName": "260722-fix-ci-workflow-discover",
+    "scope": "bugfix",
+    "status": "complete"
+  }
+]

@@ -1,0 +1,21 @@
+# Tasks — 010 App Mobile do Motorista
+
+- [x] **T10.1** Criar `mobile/lib/features/missions/domain/entities/mission.dart` com todos os campos da solicitação
+- [x] **T10.2** Criar interface `MissionsRepository` em `domain/repositories/`
+- [x] **T10.3** Criar use case `GetMyMissions` em `domain/usecases/`
+- [x] **T10.4** Criar use case `UpdateMissionStatus` em `domain/usecases/` (chama RPC `update_request_status`)
+- [x] **T10.5** Criar use case `WatchActiveMission` retornando `Stream<Mission?>` via Realtime
+- [x] **T10.6** Criar `MissionsRemoteDatasource` com queries Supabase
+- [x] **T10.7** Criar `MissionsRepositoryImpl`
+- [x] **T10.8** Criar `MissionsCubit` e `MissionsState` (Loading, ActiveMission, NoMission, Error)
+- [x] **T10.9** Criar `MissionsPage` com dois blocos: missão ativa e histórico do dia
+- [x] **T10.10** Criar `ActiveMissionCard.dart` com todos os campos da missão
+- [x] **T10.11** Criar `MissionActionButton.dart` — botão grande que exibe ação correta por status
+- [x] **T10.12** Implementar lógica de `url_launcher`: se `maps_link` → abre link; senão → Google Maps com endereço
+- [x] **T10.13** Criar `MissionHistoryList.dart` para missões concluídas/canceladas do dia
+- [x] **T10.14** Criar `NoMissionWidget.dart` com mascote jacaré e texto "Aguardando missão..."
+- [x] **T10.15** Adicionar subscription Realtime filtrada por `assigned_car_id` do motorista
+- [x] **T10.16** Cachear `car_id` em `shared_preferences` após login
+- [x] **T10.17** Criar `MissionsModule` com rota `/missions/` como home pós-login
+- [ ] **T10.18** Testar: atribuir missão na web → aparece no app em < 3 segundos
+- [ ] **T10.19** Testar: atualizar status no app → aparece no dashboard da Mesa Central

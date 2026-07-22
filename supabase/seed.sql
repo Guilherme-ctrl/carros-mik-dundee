@@ -1,0 +1,2 @@
+-- Seed de dados para desenvolvimento/testes
+-- Preencher conforme necessidade antes do evento

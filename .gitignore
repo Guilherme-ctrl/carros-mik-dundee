@@ -1,0 +1,45 @@
+# Env e segredos
+.env
+.env.local
+.env.*.local
+*.dart-define
+# Apple App Store Connect / signing keys — never commit; supply via CI secret.
+*.p8
+
+# Flutter (apps/flutter_app)
+apps/flutter_app/build/
+apps/flutter_app/.dart_tool/
+apps/flutter_app/.flutter-plugins
+apps/flutter_app/.flutter-plugins-dependencies
+apps/flutter_app/pubspec.lock
+
+# React / Node (apps/web_app)
+apps/web_app/node_modules/
+apps/web_app/dist/
+apps/web_app/.vite/
+
+# Supabase
+supabase/.branches/
+supabase/.temp/
+supabase/supabase/.temp/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# AI-DLC — the committed-vs-ignored split (workspace layout, re-rooted under aidlc/).
+# Rule of thumb: per-user session CURSORS and machine-local runtime/derived state
+# are ignored; everything that is the shared work — method, registry, state,
+# audit, artifacts — is committed.
+aidlc/active-space
+aidlc/spaces/*/intents/active-intent
+aidlc/.aidlc-clone-id
+aidlc/.aidlc-sessions/
+aidlc/spaces/*/intents/*/runtime-graph.json
+aidlc/spaces/*/intents/*/.aidlc-*
+.claude/settings.local.json
